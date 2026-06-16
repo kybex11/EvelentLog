@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./lib",
+    "bundle": false,
+    "bare": true,
+    "sourceMap": false,
+    "include": ["*.es", "**/*.es"],
+    "exclude": ["node_modules", "**/node_modules/**", "lib", "lib/**"]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "evelentlog",
+  "version": "1.0.0",
+  "description": "Fast, file-first logging library written in EvelentScript",
+  "main": "./lib/index.js",
+  "scripts": {
+    "build": "node ../bin/es build",
+    "build:watch": "node ../bin/es build --watch",
+    "example": "node examples/basic.js",
+    "bench": "node examples/benchmark.js"
+  },
+  "keywords": [
+    "evelentscript",
+    "logging",
+    "logger",
+    "log",
+    "performance",
+    "ndjson"
+  ],
+  "license": "MIT"
+}
